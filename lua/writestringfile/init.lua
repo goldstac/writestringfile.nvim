@@ -2,8 +2,8 @@ local M = {}
 
 M.snippet_text = {
   "void write_file(const std::string& filepath, const std::string& content) {",
-  "    std::ofstream file(filepath);",
-  "    file << content;",
+  "    std::ofstream file(filepath, std::ios::app);",
+  "    file << content << '\\n';",
   "}",
 }
 
